@@ -1,0 +1,48 @@
+T i N shortcutovi
+sidebar je N
+
+shift mmb - paniranje
+num 0 - camera view kad je upaljena kamera
+
+3d kursor - shift desni klik, sluzi za centar tezine itd, tamo se spawnuju novi objekti
+SHIFT C vraca kursor na normalno stanje
+
+lokacija (translacija) [m]
+rotacija [stepeni]
+skaliranje
+
+move gizmo se bira gore za pomeranje
+CTRL + kretanje/rotiranje pomera za odredjeni broj (shift je za manje)
+
+G - transform
+R - rotate
+S - scale
+
+^ stiskanjem x/y/z lockuje na osu
+
+view -> area -> quad view
+
+Shift + A - meni za dodavanje objekata
+Shift + ` - fly mode (esc da se izadje)
+num tastatura za rotiranje kamere
+NUM 0 - za kamera view
+NUM , - focus, poboljsava krecanje
+NUM / - isolate
+H - skriva objekat
+SHIFT + D - dupliranje
+SHIFT + X - lockuje jednu osu i pomera se na dve
+A  - select all, ALT + A - deselect all
+B - box select
+
+dole se moze promeniti koordinatni sistem na lokalni umesto globalni, sto pomaze za skaliranje
+
+osnove animacije:
+0. izabrati obj
+1. promeniti vremenski kusr
+2. promeniti svojstva obj
+3. zapamtiti promene key frame
+
+shortcut K za keyframe
+ako nam je kursor na nekoj koordinati u transformu, onda je slovo I za insert keyframe
+
+ctrl + space je fullscreen za ekran
