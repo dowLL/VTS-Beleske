@@ -16,7 +16,7 @@ kvalitativni podaci - nominalni (ne mogu se svrstati po rastucem/opadajucem, npr
 -----
 
 ctrl+shift+strelica -> selectuje
-data -> more filter -> standard filter za filtere (no duplications, copy results to)
+data -> more filter -> standard filter za filtere (no duplications, copy results to), obrisati prvi red sa X
 
 moze se definisati ime za listu podataka gore levo kad se selectuju
 
@@ -27,6 +27,19 @@ apsolutne frekvencije mogu sa formulom
 ili =FREQUENCY(podaci, B9:B11), gde selectujemo desne granice klasnih intervala, ali za frequency mora da se selectuju sva 3 reda
 
 sturgesova je k=1+3.3*log10(n), zaokruziti uvek na gore pomocu =ceiling
+=1+3.3*LOG10(J3) gde je J3 = n
+
 h ili duzina intervala je =opseg/sturgesova
+=(J5-J4)/K6 gde je J5 xMax, J4 xMin, K6 sturgesova
 
 =round formula je za zaokruzivanje decimale
+
+za uslove [   ,   ) je [ "< ili >", a ) ">=" ili "<="
+
+stubasti dijagram -> insert -> chart -> column chart, next, choose data range -> selectujemo nase podatke, next, categories -> selectujemo kategorije kao npr niski/srednji/visoki vodostaj
+next, pisemo naslov za dijagram, posle se za data range bira jedna kolona
+
+mogu se i oznaciti podaci, pa se moze insert chart isto gore, ali onda treba chekirati first row i column as label
+moze se i desni klik na tabelu -> insert data labels, sto ce ubaciti brojeve
+
+tabele se mogu exportovati kao image/png
